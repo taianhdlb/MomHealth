@@ -6,6 +6,7 @@ node_modules/
 # Expo
 .expo/
 dist/
+dist-android/
 web-build/
 expo-env.d.ts
 
@@ -41,3 +42,12 @@ example
 # generated native folders
 /ios
 /android
+test-results/
+playwright-report/
+releases/
+.env*
+!.env.example
+*.keystore
+credentials.json
+**/*service-account*.json
+**/*service_account*.json

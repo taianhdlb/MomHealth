@@ -1,0 +1,19 @@
+{
+  "foods": 162,
+  "recipes": 2345,
+  "omittedRecipes": 5,
+  "sources": [
+    {
+      "sha256": "9078FBEABCF7145F8AF9218076C277C89B389DE9D1DD992844DB2F0E71A5FD7B",
+      "repository": "technoob05/NutriCare_Agents",
+      "commit": "d0993d0cc48b777ba70479877627fa54a10459fe",
+      "file": "public/data/vn_food_translated.csv"
+    },
+    {
+      "sha256": "C19EB83E760D7CC48F24C04670504CCFF9630D92389944DDC4A528468EA4BE8A",
+      "repository": "nguyenkhangme/Vietnamese-Food-Nutrition-Analysis",
+      "commit": "3e62770d874a6665137b9fd6fe25b63ff016556d",
+      "file": "data/data.csv"
+    }
+  ]
+}

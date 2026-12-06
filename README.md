@@ -1,46 +1,15 @@
 # MomHealth
 
-Ứng dụng tiếng Việt để tính calories và dinh dưỡng theo khẩu phần, ghi bữa ăn và chỉ số sức khỏe, theo dõi tổng hợp 7/30 ngày. Giao diện ưu tiên chữ lớn, dễ đọc cho người trung niên.
+**MomHealth** là ứng dụng theo dõi dinh dưỡng và sức khỏe hằng ngày bằng tiếng Việt, được thiết kế với giao diện trực quan, chữ lớn và dễ đọc, đặc biệt phù hợp cho người trung niên và gia đình.
 
-## Chạy thử
+## Tính năng nổi bật
 
-Mở PowerShell tại thư mục `MomHealth`:
+- **Tra cứu thực phẩm & món ăn Việt:** Hỗ trợ 162 thực phẩm Việt Nam ngoại tuyến, 2.345 công thức món ăn tham khảo từ NutriCare và tìm kiếm thực phẩm đóng gói qua Open Food Facts.
+- **Tính calories & dinh dưỡng theo khẩu phần:** Tự động quy đổi năng lượng và dưỡng chất theo khối lượng thực tế, đồng thời cho phép tự tạo món ăn từ nhiều nguyên liệu và chia theo số phần.
+- **Nhật ký bữa ăn linh hoạt:** Ghi nhận, chỉnh sửa, xoá, khôi phục và ghi lại nhanh các món đã ăn hằng ngày.
+- **Theo dõi chỉ số sức khỏe & báo cáo:** Quản lý hồ sơ cá nhân, mục tiêu dinh dưỡng, ghi chép chỉ số sức khỏe và xem tổng hợp xu hướng 7 ngày / 30 ngày kèm gợi ý tham khảo.
+- **Sao lưu & quyền riêng tư:** Dữ liệu được lưu cục bộ trên thiết bị, hỗ trợ xuất/nhập bản sao lưu JSON và kết nối mở rộng với Google Health/FHIR.
 
-```powershell
-npm ci
-npm run web
-```
+## Lưu ý
 
-Dùng Node.js 24 LTS. Để chạy trên điện thoại qua Expo Go tương thích SDK 58, dùng `npm start` và quét QR. Bản web chạy ngay trong trình duyệt máy tính, không cần Expo Go.
-
-## Các luồng đã có
-
-- Tra 162 thực phẩm Việt ngoại tuyến; tham khảo 2.345 công thức từ NutriCare; tìm thực phẩm đóng gói qua Open Food Facts.
-- Tính calories và các chất theo khối lượng; tạo món từ nhiều nguyên liệu và số phần thực tế.
-- Ghi, sửa, xóa, khôi phục và ghi lại món đã ăn; giữ nguồn và số liệu tại thời điểm ghi.
-- Hồ sơ, mục tiêu tự nhập, báo cáo 7/30 ngày và nhận xét theo dữ liệu đã ghi.
-- Ghi chỉ số thủ công; kết nối nâng cao Google Health/FHIR với nguồn và quyền truy cập hợp lệ.
-- Xuất/nhập bản sao lưu JSON, có xác nhận trước khi nhập, chống trùng và giữ chỉnh sửa trên thiết bị. Không xuất token.
-
-## Kiểm tra và xuất bản
-
-```powershell
-npm run typecheck
-npm test
-npm run test:e2e
-npm run build:web
-npm run build:android-bundle
-npm run build:apk
-```
-
-Kiểm tra giao diện cần Microsoft Edge. `dist` là bản web, `dist-android` là bundle kiểm tra Android; cả hai không phải APK. Profile EAS `preview` tạo APK cài trực tiếp với dự án đã liên kết, không tự gửi lên Google Play.
-
-Xem [hướng dẫn xuất APK từng bước](docs/xuat-apk.md), [chạy và đóng gói](docs/release-guide.md), [kết quả kiểm tra](docs/release-verification.md) và [nguồn dữ liệu](docs/vietnam-data-sources.md).
-
-## Giới hạn dữ liệu và quyền riêng tư
-
-Thiếu dữ liệu khác với 0. Công thức tham khảo không có calories sẵn; cần xác nhận nguyên liệu và khối lượng. App chưa nhận diện món qua ảnh. Gợi ý sức khỏe mang tính tham khảo, không thay thế chẩn đoán hoặc điều trị.
-
-Nhật ký và hồ sơ lưu cục bộ chưa mã hóa. Token kết nối dùng SecureStore trên điện thoại và chỉ giữ trong phiên trên web. Bản sao lưu là tệp chứa thông tin sức khỏe chưa mã hóa; người dùng tự chọn nơi lưu. Không có máy chủ đồng bộ nhật ký riêng của MomHealth.
-
-Trước khi công bố thương mại cần kiểm thử thiết bị thật, hoàn tất chính sách riêng tư và xác minh quyền đối với nội dung công thức bên thứ ba. Các tài liệu bàn giao MVP cũ là ghi nhận lịch sử; dùng hướng dẫn và kết quả kiểm tra hiện tại ở trên.
+Các thông tin và gợi ý trong ứng dụng chỉ mang tính chất tham khảo, không thay thế cho chẩn đoán hay điều trị y tế.
